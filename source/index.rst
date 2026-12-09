@@ -22,6 +22,10 @@ Vicharak offers a comprehensive range of single-board computers (SBCs) across th
    :width: 80%
    :alt: axon top
 
+.. |axon_cm_top| image:: _static/images/rk3588-axon-cm/axon-cm-top.webp
+   :width: 80%
+   :alt: axon cm top
+
 .. |axon_lite_top| image:: _static/images/rk3576-axon-lite/axon-lite-top.webp
    :width: 80%
    :alt: axon lite top
@@ -46,6 +50,13 @@ Vicharak offers a comprehensive range of single-board computers (SBCs) across th
 
        |axon_top|
 
+    .. grid-item-card:: Axon CM
+       :link: vicharak_sbcs/axon-cm/axon-cm-home
+       :link-type: doc
+       :shadow: md
+
+       |axon_cm_top|       
+
     .. grid-item-card:: Axon Lite SBC
        :link: vicharak_sbcs/axon-lite/axon-lite-home
        :link-type: doc
@@ -68,6 +79,7 @@ Vicharak offers a comprehensive range of single-board computers (SBCs) across th
 
    Vaaman SBC <vicharak_sbcs/vaaman/vaaman-home>
    Axon SBC <vicharak_sbcs/axon/axon-home>
+   Axon CM <vicharak_sbcs/axon-cm/axon-cm-home>
    Axon Lite SBC <vicharak_sbcs/axon-lite/axon-lite-home>
    Axon Mini SBC <vicharak_sbcs/axon-mini/axon-mini-home>
 
@@ -78,6 +90,7 @@ Vicharak offers a comprehensive range of single-board computers (SBCs) across th
 
    Vaaman Downloads <vicharak_sbcs/vaaman/vaaman-downloads>
    Axon Downloads <vicharak_sbcs/axon/axon-downloads>
+   Axon CM Downloads <vicharak_sbcs/axon-cm/axon-cm-downloads>
    Axon Lite Downloads <vicharak_sbcs/axon-lite/axon-lite-downloads>
    Axon Mini Downloads <vicharak_sbcs/axon-mini/axon-mini-downloads>
 
